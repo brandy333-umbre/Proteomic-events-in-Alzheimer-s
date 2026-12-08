@@ -1,0 +1,18 @@
+Aptamers: 7005 -> proteins: 6177
+Proteins measured by more than one aptamer: 735
+Agreement of a protein's top two aptamers (Spearman): median 0.15, 444 proteins below 0.3
+
+Known AD markers with more than one aptamer:
+          EntrezGeneSymbol  median_log10   kept
+X3034.1               GFAP      3.218667   True
+X20126.19             GFAP      1.549003  False
+X4179.57             YWHAG      3.522770   True
+X8901.40             YWHAG      3.517493  False
+X13118.5             SMOC1      4.886037   True
+X5694.57             SMOC1      4.431889  False
+X5635.66             TREM2      4.606595   True
+X11851.21            TREM2      4.173489  False
+X16300.4             TREM2      3.123067  False
+
+Saved 6177 proteins -> /home/bj234/fyp/data/processed/step5_one_per_protein.csv
+Which aptamer represents each protein -> /home/bj234/fyp/Proteomic-events-in-Alzheimer-s/results/qc/step5_aptamer_choice.csv

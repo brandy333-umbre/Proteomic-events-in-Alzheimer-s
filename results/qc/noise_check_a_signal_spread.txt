@@ -1,0 +1,11 @@
+Aptamers: 7005, flagged as noise: 0 (0.0%)
+Correlation between signal and spread (Spearman): 0.41
+Flagged per NormGroup:
+           flagged  total
+NormGroup                
+S1               0   2987
+S2               0   3918
+S3               0    100
+Known AD markers flagged: none
+
+Plot: /home/bj234/fyp/Proteomic-events-in-Alzheimer-s/results/qc/noise_check_a_signal_spread.png

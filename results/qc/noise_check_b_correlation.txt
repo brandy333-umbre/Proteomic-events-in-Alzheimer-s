@@ -1,0 +1,19 @@
+Chance level (99th percentile of shuffled aptamers): 0.175
+Real aptamers' best correlation: median 0.618, lowest 0.136
+Flagged as noise: 4 of 7005 (0.1%)
+Flagged per NormGroup:
+           flagged  total
+NormGroup                
+S1               0   2987
+S2               3   3918
+S3               1    100
+Known AD markers flagged: CHI3L1
+
+Flagged aptamers (weakest first):
+                       Target  median_log10  best_abs_corr
+X11104.13              YKL-40      5.240725       0.135920
+X15388.24             FcRIIIa      3.088172       0.158779
+X10966.1   a2-HS-Glycoprotein      2.964637       0.165706
+X19230.12               GSTT1      2.083682       0.166353
+
+Plot: /home/bj234/fyp/Proteomic-events-in-Alzheimer-s/results/qc/noise_check_b_correlation.png
